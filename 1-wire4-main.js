@@ -10693,7 +10693,8 @@ void main() {
         /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: "#work", children: "Work" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: "#about", children: "About" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: "#contact", children: "Contact" }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: BEHANCE, target: "_blank", rel: "noreferrer", children: "Behance ↗" })
+        /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: BEHANCE, target: "_blank", rel: "noreferrer", children: "Behance ↗" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: "2-Abhinav-S-Resume.pdf", download: "Abhinav-S-Resume.pdf", children: "Resume ↓" })
       ] })
     ] });
   }
@@ -11290,6 +11291,10 @@ void main() {
           /* @__PURE__ */ jsxRuntimeExports.jsxs("a", { className: "nk-bigcta rv", href: BEHANCE, target: "_blank", rel: "noreferrer", children: [
             /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "nk-sq" }),
             " Behance"
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("a", { className: "nk-bigcta rv", href: "2-Abhinav-S-Resume.pdf", download: "Abhinav-S-Resume.pdf", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "nk-sq" }),
+            " Download Resume (PDF)"
           ] })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("footer", { className: "nk-footer", children: [
