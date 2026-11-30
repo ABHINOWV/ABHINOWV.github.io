@@ -2276,6 +2276,9 @@ body {
   aspect-ratio: auto;
 }
 .file-product.is-tile .file-product-photo img {
+  /* Keep project close bars visible while scrolling. */
+  .offgrid-project-bar{position:sticky;top:62px;z-index:20}
+  
   aspect-ratio: 1;
   object-fit: cover;
 }
@@ -4550,3 +4553,7 @@ html[data-theme='dark'] { --desk: #0f0e0c; }
 }
 
 .nk-portrait-tag { display: none !important; }
+
+
+/* Keep project close bars in view while scrolling the project pages. */
+.offgrid-project-bar{position:sticky;top:62px;z-index:20}
