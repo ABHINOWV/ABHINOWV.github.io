@@ -10268,12 +10268,11 @@ void main() {
     { img: abstract3d, title: "Abstract 3D modeling", sub: "Form and material studies", tag: "3D", route: "/abstract3d" },
     { img: altus, title: "Altus", sub: "Brand identity", tag: "Branding", route: "/altus" },
     { img: yatai, title: "Yatai Bowl", sub: "Restaurant branding", tag: "Branding", route: "/yatai" },
-    { img: offgridHero, title: "OFFGRID", sub: "Streetwear brand identity concept", tag: "Branding", route: "/offgrid" },
-    { img: nbCover, title: "No Borders", sub: "Campaign styling", tag: "Campaign", route: "/noborders" }
+    { img: offgridHero, title: "OFFGRID", sub: "Streetwear brand identity concept", tag: "Branding", route: "/offgrid" }
   ];
   const disciplines = [
     { name: "Brand identity", count: "03" },
-    { name: "Campaign design", count: "03" },
+    { name: "Campaign design", count: "02" },
     { name: "Film", count: "02" },
     { name: "3D & motion", count: "01" }
   ];
@@ -10291,7 +10290,7 @@ void main() {
     },
     {
       n: "[ 02 ]",
-      count: "03",
+      count: "02",
       name: "Campaign design",
       short: "Campaigns",
       img: stussy,
@@ -10324,7 +10323,7 @@ void main() {
     }
   ];
   const stats = [
-    { n: "09", label: "Selected projects across branding, campaigns, film and 3D." },
+    { n: "08", label: "Selected projects across branding, campaigns, film and 3D." },
     { n: "30", label: "Appreciations from the design community on Behance." },
     { n: "523", label: "Project views and counting on Behance." },
     { n: "2020", label: "One point of contact since 2020, from first idea to final files." }
@@ -11143,7 +11142,7 @@ void main() {
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "nk-hero-labels", children: [
             /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "Independent" }),
             /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "Ahmedabad, IN" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "Selected work [09]" })
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "Selected work [08]" })
           ] }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(FluidGiant, {}),
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "nk-hero-grid", children: [
@@ -11230,7 +11229,7 @@ void main() {
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "nk-section", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx(Label, { n: "05", children: "Project index" }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "nk-h2 nk-h2-xl rv", children: "All nine projects" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "nk-h2 nk-h2-xl rv", children: "All eight projects" }),
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "nk-tickets", children: [
             works.map((w2, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(Link, { className: `nk-ticket nk-ticket-f${i % 3} rv`, to: w2.route, children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "nk-ticket-name", children: w2.title }),
@@ -11252,7 +11251,7 @@ void main() {
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rc-totals rv", children: [
             /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "SUBTOTAL" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "09 PROJECTS" })
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "08 PROJECTS" })
             ] }),
             /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "TAX" }),
@@ -11260,7 +11259,7 @@ void main() {
             ] }),
             /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rc-total", children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "TOTAL" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "09" })
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "08" })
             ] }),
             /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "PAID BY" }),
@@ -12058,10 +12057,6 @@ function Mp3Block() {
         "YATAI BOWL ",
         /* @__PURE__ */ jsxRuntimeExports.jsx("em", { children: "/ BRANDING" })
       ] }), children: /* @__PURE__ */ jsxRuntimeExports.jsx(YataiProject, {}) }) }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(Route, { path: "/noborders", element: /* @__PURE__ */ jsxRuntimeExports.jsx(CsRoute, { bar: /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
-        "NO BORDERS ",
-        /* @__PURE__ */ jsxRuntimeExports.jsx("em", { children: "/ CAMPAIGN" })
-      ] }), children: /* @__PURE__ */ jsxRuntimeExports.jsx(NoBordersProject, {}) }) }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(Route, { path: "*", element: /* @__PURE__ */ jsxRuntimeExports.jsx(Portfolio, {}) })
     ] });
   }
